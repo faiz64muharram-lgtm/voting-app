@@ -1,0 +1,52 @@
+#center { max-width: 900px; margin: 0 auto; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; gap: 40px; text-align: center; }
+.hero { display: flex; align-items: center; gap: 24px; justify-content: center; flex-wrap: wrap; }
+.hero .framework { width: 90px; height: 90px; border-radius: 50%; }
+.hero .vite { width: 64px; height: 64px; }
+.intro { display: grid; gap: 8px; }
+.intro h2 { font-weight: 500; color: #3b63e8; }
+.student-list { width: 100%; }
+.student-list h2 { margin-bottom: 16px; }
+.student-grid { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.profile { width: 200px; padding: 16px; border-radius: 16px; background: #fff; border: 1px solid #e5e7eb; display: grid; gap: 6px; justify-items: center; }
+.profile-avatar { font-size: 3rem; }
+.profile-meta { font-size: 0.85rem; color: #6b7280; }
+.profile-status { font-size: 0.75rem; padding: 2px 10px; border-radius: 999px; font-weight: 600; }
+.profile-status.on { background: #dcfce7; color: #166534; }
+.profile-status.off { background: #f3f4f6; color: #6b7280; }
+.profile-skills { list-style: none; padding: 0; margin: 4px 0 0; display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.profile-skills li { font-size: 0.75rem; background: #eef2ff; color: #3b63e8; padding: 2px 8px; border-radius: 6px; }
+.ticks, #spacer { height: 24px; }
+
+.voting { width: 100%; }
+.voting-candidates { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; }
+.candidate { text-align: center; padding: 8px; border-radius: 16px; border: 2px solid transparent; }
+.candidate-leading { border-color: gold; }
+.vote-count { font-size: 1.5rem; font-weight: 700; margin: 12px 0 8px; }
+.vote-actions { display: flex; gap: 8px; justify-content: center; }
+
+/* tombol: dasar (outline) */
+.vote-actions button, .vote-summary button {
+  font: inherit; font-weight: 600; font-size: 0.9rem;
+  padding: 8px 18px; border-radius: 8px; cursor: pointer;
+  color: #374151; background: #fff; border: 1px solid #e5e7eb;
+  transition: background 0.2s, border-color 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+.vote-actions button:hover:not(:disabled), .vote-summary button:hover:not(:disabled) {
+  background: #f3f4f6; border-color: #d1d5db;
+}
+.vote-actions button:active:not(:disabled), .vote-summary button:active:not(:disabled) { transform: translateY(1px); }
+.vote-actions button:focus-visible, .vote-summary button:focus-visible { outline: 2px solid #3b63e8; outline-offset: 2px; }
+
+/* tombol Vote = primary */
+.vote-actions button:first-child { color: #fff; background: #3b63e8; border-color: #3b63e8; }
+.vote-actions button:first-child:hover:not(:disabled) { background: #2f52cc; border-color: #2f52cc; }
+
+/* tombol disabled */
+.vote-actions button:disabled, .vote-summary button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.vote-summary { text-align: center; margin-top: 20px; }
+
+/* VoteBar */
+.vote-bar { display: flex; height: 12px; width: 100%; max-width: 680px; margin: 20px auto 0; border-radius: 999px; overflow: hidden; background: #e8b84b; }
+.vote-bar-a { background: #3b63e8; transition: width 0.4s ease; }
+.vote-bar-b { flex: 1; background: #e8b84b; }
